@@ -17,4 +17,9 @@
     <ProjectReference Include="..\FWMS.Domain\FWMS.Domain.csproj" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Folder Include="Data\" />
+    <Folder Include="Repositories\" />
+  </ItemGroup>
+
 </Project>
